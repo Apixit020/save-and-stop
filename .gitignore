@@ -1,0 +1,34 @@
+# Python environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Runtime captures, evidence, and recordings
+output/
+recordings/
+cars.mp4
+
+# Machine-specific capture region, camera endpoints, and calibration profiles
+capture_region.json
+zone_points.json
+zones.json
+
+# Local credentials and app state
+.env
+.env.*
+!.env.example
+settings.json
+
+# Large unused model checkpoint; yolov8n.pt is the documented default
+yolov8s.pt
+
+# Local QA artifact can contain absolute paths and screenshots
+design-qa.md
+
+# Common editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
